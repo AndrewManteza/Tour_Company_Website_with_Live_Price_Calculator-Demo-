@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Saltmarsh Kayak Co.</title>
+<meta name="claude:search" content="A demo small-business website for a fictional kayak tour company. Visitors browse trips, filter by level, price a group and send a sample enquiry. Illustrated dusk marsh in teal and coral. Also a landing page or tour operator site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Small-group kayak trips through the salt marsh. Demo website.">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b3f48;--teal:#14707a;--sky:#ffd9b8;--coral:#d8432b;--foam:#f3fbfa;--ink:#0c2b31}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--foam);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;color-scheme:light;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,68px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}p{margin:0}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+a{color:inherit}:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;border-radius:10px;background:var(--coral);color:#fff;font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b93520}
+header{position:relative;background:var(--sky);overflow:hidden}
+header svg{position:absolute;inset:0;width:100%;height:100%}
+nav{position:relative;display:flex;flex-wrap:wrap;gap:4px 26px;align-items:center;padding-block:18px}
+nav b{font:700 22px Gabarito,sans-serif;margin-right:auto}nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{position:relative;padding-block:clamp(24px,5vw,56px) clamp(300px,36vw,400px);display:grid;gap:18px;justify-items:start}
+.hero p{max-width:44ch;font-size:19px}
+.sec{padding-block:clamp(48px,7vw,88px)}
+.top{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:end;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:44px;padding:0 18px;border-radius:99px;border:2px solid var(--teal);background:none;color:var(--deep);font:600 16px Figtree,sans-serif;cursor:pointer}
+.chips [aria-pressed=true]{background:var(--teal);color:#fff}
+.trips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.trips article{background:#fff;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.trips svg{display:block;width:100%;height:170px}.trips div{padding:20px;display:grid;gap:10px;flex:1;align-content:start}
+.trips .f{display:flex;justify-content:space-between;align-items:center;align-self:end;padding-top:8px;font-weight:600}
+.trips button{min-height:44px;border:0;background:none;color:var(--coral);font:600 16px Figtree,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.inc{background:var(--deep);color:#e9f8f7}.inc .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
+.inc ul{margin:0;padding:0;list-style:none}.inc li{padding:14px 0;border-bottom:1px solid #3a6e75}.inc li b{display:block;font-size:19px}
+.book{background:var(--sky)}.book .w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:44px;align-items:start}
+form{background:#fff;padding:26px;border-radius:16px;display:grid;gap:16px}label{display:grid;gap:6px;font-weight:600}
+input,select{font:16px Figtree,sans-serif;min-height:48px;padding:0 12px;border:2px solid #9dbfc2;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.price{font:700 46px Gabarito,sans-serif;margin-block:14px 2px}
+#msg:not(:empty){background:#dff3ee;padding:12px;border-radius:8px}
+footer{background:var(--deep);color:#d5ecec;padding-block:30px}footer .w{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+@media(max-width:560px){nav b{flex-basis:100%}}
+@media(prefers-reduced-motion:no-preference){#boat{animation:b 5s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(6px) rotate(.6deg)}}#boat{transform-box:fill-box;transform-origin:center}}
+</style></head><body>
+<header>
+<svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe7cf"/><stop offset="1" stop-color="#ffb58c"/></linearGradient><linearGradient id="wa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ef9b7c"/><stop offset=".35" stop-color="#2f8d93"/><stop offset="1" stop-color="#0b4a54"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h1440v560H0z"/><circle cx="1060" cy="420" r="92" fill="#fff3dc"/>
+<path fill="#d99a8d" d="M0 480q160-60 330-22t340-14 380 10 390-24v130H0z"/><path fill="#7f8b88" d="M0 512q220-44 460-8t500-10 480-6v70H0z"/>
+<path fill="url(#wa)" d="M0 545h1440v275H0z"/>
+<g fill="#fff3dc" opacity=".75"><path d="M985 562h150v5H985zM1010 582h108v5h-108zM960 604h190v5H960zM1030 628h70v5h-70z"/></g>
+<path fill="#3d6a4d" d="M0 560q120-34 250-6 60 14 100 34-190 26-350 20zM1440 556q-130-26-240 4-50 14-70 32 150 24 310 16z"/>
+<g stroke="#2c5640" stroke-width="5" stroke-linecap="round" fill="none"><path d="M40 590q4-60-14-100M70 592q-2-70 16-120M104 592q0-50 22-88M150 590q-4-50-16-80M196 588q2-50 20-76M1400 590q-4-70 14-110M1366 592q0-60-20-104M1320 592q2-50 18-86M1270 588q-2-40-16-70"/></g>
+<g fill="#8a4a35"><rect x="80" y="446" width="11" height="42" rx="5"/><rect x="1408" y="454" width="11" height="42" rx="5"/><rect x="1340" y="462" width="11" height="40" rx="5"/></g>
+<ellipse cx="720" cy="712" rx="250" ry="13" fill="#083a43" opacity=".55"/>
+<g id="boat"><path d="M812 540L590 672" stroke="#fbe9d2" stroke-width="7" stroke-linecap="round"/><path d="M838 512q22 4 14 26l-40 18q-8-22 26-44zM566 700q-22-4-14-26l40-18q8 22-26 44z" fill="#fbe9d2"/>
+<path d="M684 672q-6-70 32-78 42 4 40 78z" fill="#f4c542"/><path d="M724 594q34 8 32 78h-22q6-50-10-78z" fill="#cf9b20"/><path d="M700 612q30 24 72-46M704 616q-20 34-60 26" stroke="#0b3f48" stroke-width="15" stroke-linecap="round" fill="none"/>
+<circle cx="718" cy="566" r="24" fill="#a5694b"/><path d="M688 562q4-34 32-34t32 32q-32-10-64 2z" fill="#0b3f48"/><path d="M684 562h78v7h-78z" fill="#0b3f48"/>
+<path d="M470 668q130-12 250-12t252 12q-70 44-252 44t-250-44z" fill="#d8432b"/><path d="M482 680q120 14 238 14t240-14q-80 32-240 32t-238-32z" fill="#a92f1b"/><path d="M640 660q80-12 160 0-80 12-160 0z" fill="#5f1a10"/></g>
+</svg>
+<nav class="w"><b>Saltmarsh Kayak Co.</b><a href="#trips">Trips</a><a href="#included">What’s included</a><a href="#book">Book</a></nav>
+<div class="w hero"><h1>Paddle the marsh while the tide does half the work</h1><p>Guided trips for up to eight people, timed to the tide. No experience needed on most of them.</p><a class="btn" href="#book">Price your group</a></div>
+</header>
+<main>
+<section class="sec w" id="trips"><div class="top"><h2>Pick a trip</h2><div class="chips" role="group" aria-label="Filter by level"></div></div><div class="trips"></div></section>
+<section class="inc sec" id="included"><div class="w"><div><h2>Turn up with a towel. We bring the rest.</h2></div><ul><li><b>Boat, paddle and life jacket</b>Fitted on the beach before you launch.</li><li><b>Dry bag and splash top</b>Your phone stays dry even if you don’t.</li></ul><ul><li><b>A guide for every eight people</b>Small groups, so nobody gets left behind.</li><li><b>Free weather changes</b>If we call it off, you choose a new date or a refund.</li></ul></div></section>
+<section class="book sec" id="book"><div class="w"><div><h2>Price your group</h2><div class="price" id="price"></div><p id="calc"></p></div>
+<form id="f"><label for="trip">Trip<select id="trip"></select></label><div class="two"><label for="adults">Adults<input id="adults" type="number" min="1" max="8" value="2"></label><label for="kids">Children<input id="kids" type="number" min="0" max="7" value="1"></label></div><label for="date">Date<input id="date" type="date" required></label><label for="who">First name<input id="who" required maxlength="40"></label><button class="btn" style="justify-content:center">Send enquiry</button><div id="msg" role="status"></div></form></div></section>
+</main>
+<footer><div class="w"><span>Saltmarsh Kayak Co.</span><span>Demo website for a fictional business. The form sends nothing.</span></div></footer>
+<script>{
+const $=i=>document.getElementById(i),T=[
+{n:'First light paddle',l:'Beginner',h:'2 hours',p:48,d:'Flat water, herons and coffee from a flask on the sandbar.',c:['#ffd3a8','#f0906c','#2f8d93'],s:'<circle cx="230" cy="92" r="30" fill="#fff3dc"/>'},
+{n:'Creek explorer',l:'Beginner',h:'3 hours',p:62,d:'Wind through narrow creeks on the rising tide and drift home.',c:['#bfe5e6','#5a8f5f','#14707a'],s:'<path d="M130 170q60-40 10-62t40-30" stroke="#d6f1f0" stroke-width="16" fill="none"/>'},
+{n:'Island crossing',l:'Intermediate',h:'5 hours',p:95,d:'Open water to the island, lunch on the beach, back before dusk.',c:['#cfe8f5','#e0c48b','#1b5f86'],s:'<path d="M170 112q50-52 120 0z" fill="#4f7d54"/>'}];
+let lv='All',L=['All','Beginner','Intermediate'];
+const cards=()=>{document.querySelector('.chips').innerHTML=L.map(l=>`<button aria-pressed="${l==lv}">${l}</button>`).join('');
+document.querySelector('.trips').innerHTML=T.map((t,i)=>lv=='All'||t.l==lv?`<article><svg viewBox="0 0 320 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="${t.c[0]}" d="M0 0h320v170H0z"/>${i==0?t.s:''}<path fill="${t.c[1]}" d="M0 104q80-26 160-6t160-8v80H0z"/><path fill="${t.c[2]}" d="M0 122q80-8 160 0t160 0v48H0z"/>${i?t.s:''}<path d="M60 138q44 14 88 0-14 18-44 18t-44-18z" fill="#d8432b"/><circle cx="104" cy="120" r="7" fill="#0b3f48"/><path d="M96 140q0-14 8-14t8 14z" fill="#f4c542"/></svg><div><h3>${t.n}</h3><span>${t.l}, ${t.h}</span><p>${t.d}</p><span class="f">$${t.p} per adult<button data-i="${i}">Choose</button></span></div></article>`:'').join('')};
+const price=()=>{const t=T[$('trip').value],a=Math.min(8,Math.max(1,+$('adults').value||1)),k=Math.min(8-a,Math.max(0,+$('kids').value||0)),sum=a*t.p+k*t.p/2;$('price').textContent='$'+sum.toLocaleString('en-US');$('calc').textContent=`${t.n} for ${a} adult${a>1?'s':''}${k?` and ${k} child${k>1?'ren':''} at half price`:''}. Groups go up to eight.`;return sum};
+$('trip').innerHTML=T.map((t,i)=>`<option value="${i}">${t.n}</option>`).join('');
+const d=new Date();$('date').min=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(x=>String(x).padStart(2,'0')).join('-');
+document.querySelector('.chips').onclick=e=>{if(e.target.tagName=='BUTTON'){lv=e.target.textContent;cards()}};
+document.querySelector('.trips').onclick=e=>{const i=e.target.dataset.i;if(i){$('trip').value=i;price();$('book').scrollIntoView()}};
+$('f').oninput=price;$('f').onsubmit=e=>{e.preventDefault();$('msg').textContent=`Thanks, ${$('who').value.trim()}. On a live site this enquiry would now reach the owner’s inbox. This demo sent nothing.`};
+cards();price()}</script></body></html>
